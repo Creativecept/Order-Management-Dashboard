@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Management Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <div class="header">
+      <h1>📦 Order Management Dashboard</h1>
+      <p>Track, manage, and fulfill orders in real-time</p>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+      <!-- Sidebar Filters -->
+      <aside class="sidebar">
+        <h3>Filters</h3>
+
+        <div class="filter-group">
+          <span class="filter-group-title">Delivery Status</span>
+          <label>
+            <input type="checkbox" checked />
+            All Orders
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            Shipped
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            Pending
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            Processing
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            Cancelled
+          </label>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-group-title">Priority</span>
+          <label>
+            <input type="checkbox" checked />
+            Standard
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            Express
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            Overnight
+          </label>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-group-title">Payment Status</span>
+          <label>
+            <input type="checkbox" checked />
+            All Payments
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            Paid
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            Pending
+          </label>
+        </div>
+
+        <button class="reset-btn">↻ Reset Filters</button>
+      </aside>
+
+      <!-- Main Content -->
+      <div class="main-content">
+        <!-- Metrics Cards -->
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-label">Total Orders</div>
+            <div class="metric-value">1,247</div>
+            <div class="metric-change">↑ 18% from last week</div>
+          </div>
+          <div class="metric-card success">
+            <div class="metric-label">Shipped</div>
+            <div class="metric-value">892</div>
+            <div class="metric-change">71.5% of total orders</div>
+          </div>
+          <div class="metric-card warning">
+            <div class="metric-label">Processing</div>
+            <div class="metric-value">245</div>
+            <div class="metric-change">19.7% of total orders</div>
+          </div>
+          <div class="metric-card danger">
+            <div class="metric-label">Cancelled</div>
+            <div class="metric-value">38</div>
+            <div class="metric-change">3.0% of total orders</div>
+          </div>
+          <div class="metric-card info">
+            <div class="metric-label">Pending Review</div>
+            <div class="metric-value">72</div>
+            <div class="metric-change">Requires attention</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">Revenue Today</div>
+            <div class="metric-value">$42,890</div>
+            <div class="metric-change">↑ 5.2% vs yesterday</div>
+          </div>
+        </div>
+
+        <!-- Search and Order List -->
+        <div>
+          <div class="search-container">
+            <div class="search-bar">
+              <span>🔍</span>
+              <input
+                type="text"
+                placeholder="Search by Order ID, Customer Name, or Tracking..."
+              />
+            </div>
+          </div>
+
+          <div class="order-list">
+            <!-- Order 1 -->
+            <div class="order-item">
+              <div class="order-info">
+                <div class="order-meta">
+                  <div class="order-header">
+                    <span class="order-id">#ORD-2024-8734</span>
+                  </div>
+                  <div class="order-customer">Sarah Johnson</div>
+                  <div class="order-details">
+                    <span>📅 Ordered: Dec 18, 2024</span>
+                    <span>🚚 Est. Delivery: Dec 22, 2024</span>
+                  </div>
+                </div>
+              </div>
+              <div class="order-right">
+                <span class="status-badge status-shipped">✓ Shipped</span>
+                <div class="order-amount">$284.50</div>
+              </div>
+            </div>
+
+            <!-- Order 2 -->
+            <div class="order-item">
+              <div class="order-info">
+                <div class="order-meta">
+                  <div class="order-header">
+                    <span class="order-id">#ORD-2024-8733</span>
+                  </div>
+                  <div class="order-customer">Michael Chen</div>
+                  <div class="order-details">
+                    <span>📅 Ordered: Dec 19, 2024</span>
+                    <span>⏳ Processing</span>
+                  </div>
+                </div>
+              </div>
+              <div class="order-right">
+                <span class="status-badge status-processing">◐ Processing</span>
+                <div class="order-amount">$156.99</div>
+              </div>
+            </div>
+
+            <!-- Order 3 -->
+            <div class="order-item">
+              <div class="order-info">
+                <div class="order-meta">
+                  <div class="order-header">
+                    <span class="order-id">#ORD-2024-8732</span>
+                  </div>
+                  <div class="order-customer">Emma Rodriguez</div>
+                  <div class="order-details">
+                    <span>📅 Ordered: Dec 17, 2024</span>
+                    <span>🚚 Est. Delivery: Dec 21, 2024</span>
+                  </div>
+                </div>
+              </div>
+              <div class="order-right">
+                <span class="status-badge status-shipped">✓ Shipped</span>
+                <div class="order-amount">$523.00</div>
+              </div>
+            </div>
+
+            <!-- Order 4 -->
+            <div class="order-item">
+              <div class="order-info">
+                <div class="order-meta">
+                  <div class="order-header">
+                    <span class="order-id">#ORD-2024-8731</span>
+                  </div>
+                  <div class="order-customer">James Wilson</div>
+                  <div class="order-details">
+                    <span>📅 Ordered: Dec 19, 2024</span>
+                    <span>⏳ Pending Fulfillment</span>
+                  </div>
+                </div>
+              </div>
+              <div class="order-right">
+                <span class="status-badge status-pending">⌛ Pending</span>
+                <div class="order-amount">$89.99</div>
+              </div>
+            </div>
+
+            <!-- Order 5 -->
+            <div class="order-item">
+              <div class="order-info">
+                <div class="order-meta">
+                  <div class="order-header">
+                    <span class="order-id">#ORD-2024-8730</span>
+                  </div>
+                  <div class="order-customer">Lisa Anderson</div>
+                  <div class="order-details">
+                    <span>📅 Ordered: Dec 16, 2024</span>
+                    <span>🚚 Delivered: Dec 20, 2024</span>
+                  </div>
+                </div>
+              </div>
+              <div class="order-right">
+                <span class="status-badge status-shipped">✓ Shipped</span>
+                <div class="order-amount">$412.50</div>
+              </div>
+            </div>
+
+            <!-- Order 6 -->
+            <div class="order-item">
+              <div class="order-info">
+                <div class="order-meta">
+                  <div class="order-header">
+                    <span class="order-id">#ORD-2024-8729</span>
+                  </div>
+                  <div class="order-customer">David Martinez</div>
+                  <div class="order-details">
+                    <span>📅 Ordered: Dec 18, 2024</span>
+                    <span>✗ Order Cancelled</span>
+                  </div>
+                </div>
+              </div>
+              <div class="order-right">
+                <span class="status-badge status-cancelled">✕ Cancelled</span>
+                <div class="order-amount">$198.75</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Customer Info Sidebar -->
+        <div class="customer-panel">
+          <h3>Customer Information - Sarah Johnson</h3>
+          <div class="customer-header">
+            <div class="customer-info">
+              <div class="customer-name">👤 Sarah Johnson</div>
+              <div class="info-row">
+                <span class="info-label">Email</span>
+                <span class="info-value">sarah.johnson@email.com</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">Phone</span>
+                <span class="info-value">+1 (555) 123-4567</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">Customer Since</span>
+                <span class="info-value">March 2023</span>
+              </div>
+            </div>
+            <div class="customer-info">
+              <div class="customer-name">📊 Order Statistics</div>
+              <div class="info-row">
+                <span class="info-label">Total Orders</span>
+                <span class="info-value">24</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">Total Spent</span>
+                <span class="info-value">$3,847.50</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">Avg Order Value</span>
+                <span class="info-value">$160.31</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Order Timeline -->
+          <div class="order-timeline">
+            <h4>Order Timeline & Status</h4>
+
+            <div class="timeline-item completed">
+              <div class="timeline-dot">✓</div>
+              <div class="timeline-content">
+                <div class="timeline-title">Order Confirmed</div>
+                <div class="timeline-time">December 18, 2024 at 10:30 AM</div>
+              </div>
+            </div>
+
+            <div class="timeline-item completed">
+              <div class="timeline-dot">✓</div>
+              <div class="timeline-content">
+                <div class="timeline-title">Payment Processed</div>
+                <div class="timeline-time">December 18, 2024 at 10:35 AM</div>
+              </div>
+            </div>
+
+            <div class="timeline-item completed">
+              <div class="timeline-dot">✓</div>
+              <div class="timeline-content">
+                <div class="timeline-title">Order Packed</div>
+                <div class="timeline-time">December 19, 2024 at 2:15 PM</div>
+              </div>
+            </div>
+
+            <div class="timeline-item current">
+              <div class="timeline-dot">📦</div>
+              <div class="timeline-content">
+                <div class="timeline-title">Shipped with FedEx</div>
+                <div class="timeline-time">December 20, 2024 at 8:00 AM</div>
+                <div class="timeline-time">Tracking: FDX 1234567890</div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot">🏠</div>
+              <div class="timeline-content">
+                <div class="timeline-title">Out for Delivery</div>
+                <div class="timeline-time">Expected: December 22, 2024</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="action-buttons">
+            <button class="btn btn-primary">📧 Send Status Update</button>
+            <button class="btn btn-primary">🖨️ Print Label</button>
+            <button class="btn btn-secondary">📞 Contact Customer</button>
+            <button class="btn btn-secondary">↩️ Process Return</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
